@@ -2,20 +2,19 @@
   "name": "aziz-portfolio",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "dependencies": {
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "lucide-react": "0.460.0",
     "@google/genai": "^1.41.0"
   },
-  "dependencies": {
-  "react": "18.3.1",
-  "react-dom": "18.3.1",
-  "lucide-react": "0.460.0",
-  "@google/genai": "^1.41.0",
-  "firebase": "^10.8.1"
-},
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.1",
+    "typescript": "^5.5.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
