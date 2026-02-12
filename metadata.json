@@ -1,0 +1,7 @@
+{
+  "name": "Abdulaziz Abdullatif Portfolio",
+  "description": "Professional portfolio for Saudi radio host and voice-over artist Abdulaziz Abdullatif with a built-in content management system.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
